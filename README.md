@@ -272,26 +272,26 @@
 ## 编程统计
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-283%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-301%20hrs%2037%20mins-blue?style=flat)
 
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     4399 commits        ██████░░░░░░░░░░░░░░░░░░░   22.02 % 
-🌆 白天                     11222 commits       ██████████████░░░░░░░░░░░   56.18 % 
-🌃 傍晚                     4177 commits        █████░░░░░░░░░░░░░░░░░░░░   20.91 % 
-🌙 晚上                     177 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+🌞 早晨                     4430 commits        ██████░░░░░░░░░░░░░░░░░░░   22.10 % 
+🌆 白天                     11252 commits       ██████████████░░░░░░░░░░░   56.14 % 
+🌃 傍晚                     4182 commits        █████░░░░░░░░░░░░░░░░░░░░   20.87 % 
+🌙 晚上                     177 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
 ```
 📅 **星期一 时的我最有干劲** 
 
 ```text
-星期一                      3701 commits        █████░░░░░░░░░░░░░░░░░░░░   18.53 % 
-星期二                      3590 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.97 % 
-星期三                      3402 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
-星期四                      3394 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-星期五                      3631 commits        █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
-星期六                      1259 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
-星期日                      998 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+星期一                      3722 commits        █████░░░░░░░░░░░░░░░░░░░░   18.57 % 
+星期二                      3597 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
+星期三                      3405 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
+星期四                      3406 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
+星期五                      3649 commits        █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
+星期六                      1262 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+星期日                      1000 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
 ```
 
 
@@ -301,63 +301,61 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-PHP                      15 hrs 32 mins      ██████████████░░░░░░░░░░░   57.63 % 
-Vue                      3 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
-Markdown                 2 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
-Bash                     1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
-JSON                     54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
+PHP                      2 hrs 32 mins       ███████████████████░░░░░░   76.50 % 
+Markdown                 29 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
+Vue                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
+JSON                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+TypeScript               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
 
 🔥 编辑器: 
-VS Code                  18 hrs 12 mins      █████████████████░░░░░░░░   67.56 % 
-Claude Code              8 hrs 44 mins       ████████░░░░░░░░░░░░░░░░░   32.44 % 
+VS Code                  2 hrs 31 mins       ███████████████████░░░░░░   75.84 % 
+Claude Code              48 mins             ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
 
 🐱‍💻 项目: 
-tools-laravel            19 hrs 37 mins      ██████████████████░░░░░░░   72.75 % 
-Blog                     2 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
-ToolsApi                 1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
-bilibili-danmuji         54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
-ai                       41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
+tools-laravel            3 hrs 18 mins       █████████████████████████   99.41 % 
+Blog                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 
 💻 操作系统: 
-Mac                      26 hrs 57 mins      █████████████████████████   100.00 % 
+Mac                      3 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 13 mins (52.75%)
+⏱ AI Coding Time: 1 hr 5 mins (33.0%)
 
-✍️ 11,517 lines written by AI, 1,182 lines written by hand (90.69% AI-written)
+✍️ 2,575 lines written by AI, 453 lines written by hand (85.04% AI-written)
 
-🔤 10,903,675 Input Tokens, 1,322,431 Output Tokens
+🔤 467,586 Input Tokens, 146,488 Output Tokens
 
-💵 $1160.84 Estimated AI Cost This Week
+💵 $78.13 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 133 AI Prompts
+🧠 4 AI Sessions, 14 AI Prompts
 
-DeepSeek                 12,332 lines        █████████████████████████   100.00 % 
+Claude-Code              1,448 lines         ██████████████████░░░░░░░   73.39 % 
+Vscode                   525 lines           ███████░░░░░░░░░░░░░░░░░░   26.61 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 90.69% of written lines came from AI
-📚 Verbose Prompter — average 2,221 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 16.06% of changed lines were hand-edited
+🤖 AI-Driven — 85.04% of written lines came from AI
+📚 Verbose Prompter — average 2,534 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 21.04% of changed lines were hand-edited
 ```
 
 **我最常使用 PHP** 
 
 ```text
-PHP                      33 repos            ████████████░░░░░░░░░░░░░   47.14 % 
-Go                       12 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.14 % 
-Vue                      9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.86 % 
-Astro                    4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
-Python                   4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+PHP                      34 repos            ████████████░░░░░░░░░░░░░   49.28 % 
+Go                       12 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
+Vue                      9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
+Python                   4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
+Astro                    3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
 ```
 
 
 
 
- Last Updated on 01/11/2026 00:30:58 UTC
+ Last Updated on 21/12/2026 03:22:49 UTC
 <!--END_SECTION:waka-->
 
 ---
