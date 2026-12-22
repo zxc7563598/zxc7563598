@@ -301,45 +301,45 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-PHP                      2 hrs 32 mins       ███████████████████░░░░░░   76.50 % 
-Markdown                 29 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-Vue                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
-JSON                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
-TypeScript               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+PHP                      15 mins             ███████████████░░░░░░░░░░   61.46 % 
+Markdown                 4 mins              █████░░░░░░░░░░░░░░░░░░░░   18.77 % 
+TypeScript               2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Vue                      0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.10 % 
+Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
 
 🔥 编辑器: 
-VS Code                  2 hrs 31 mins       ███████████████████░░░░░░   75.84 % 
-Claude Code              48 mins             ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
+VS Code                  14 mins             ██████████████░░░░░░░░░░░   56.54 % 
+Claude Code              10 mins             ███████████░░░░░░░░░░░░░░   43.46 % 
 
 🐱‍💻 项目: 
-tools-laravel            3 hrs 18 mins       █████████████████████████   99.41 % 
-Blog                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+tools-laravel            23 mins             ████████████████████████░   94.76 % 
+Blog                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
 
 💻 操作系统: 
-Mac                      3 hrs 19 mins       █████████████████████████   100.00 % 
+Mac                      25 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 5 mins (33.0%)
+⏱ AI Coding Time: 14 mins (59.37%)
 
-✍️ 2,575 lines written by AI, 453 lines written by hand (85.04% AI-written)
+✍️ 258 lines written by AI, 3 lines written by hand (98.85% AI-written)
 
-🔤 467,586 Input Tokens, 146,488 Output Tokens
+🔤 326,281 Input Tokens, 31,921 Output Tokens
 
-💵 $78.13 Estimated AI Cost This Week
+💵 $31.43 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 14 AI Prompts
+🧠 3 AI Sessions, 6 AI Prompts
 
-Claude-Code              1,448 lines         ██████████████████░░░░░░░   73.39 % 
-Vscode                   525 lines           ███████░░░░░░░░░░░░░░░░░░   26.61 % 
+Vscode                   265 lines           █████████████████████████   100.00 % 
+Claude-Code              0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 85.04% of written lines came from AI
-📚 Verbose Prompter — average 2,534 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 21.04% of changed lines were hand-edited
+🤖 AI-Driven — 98.85% of written lines came from AI
+📚 Verbose Prompter — average 2,748 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 2.21% of changed lines were hand-edited
 ```
 
 **我最常使用 PHP** 
@@ -355,7 +355,7 @@ Astro                    3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 03:22:49 UTC
+ Last Updated on 22/12/2026 02:55:44 UTC
 <!--END_SECTION:waka-->
 
 ---
