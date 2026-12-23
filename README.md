@@ -277,21 +277,21 @@
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     4430 commits        ██████░░░░░░░░░░░░░░░░░░░   22.10 % 
-🌆 白天                     11252 commits       ██████████████░░░░░░░░░░░   56.14 % 
-🌃 傍晚                     4182 commits        █████░░░░░░░░░░░░░░░░░░░░   20.87 % 
+🌞 早晨                     4448 commits        ██████░░░░░░░░░░░░░░░░░░░   22.13 % 
+🌆 白天                     11286 commits       ██████████████░░░░░░░░░░░   56.14 % 
+🌃 傍晚                     4191 commits        █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
 🌙 晚上                     177 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
 ```
 📅 **星期一 时的我最有干劲** 
 
 ```text
-星期一                      3722 commits        █████░░░░░░░░░░░░░░░░░░░░   18.57 % 
-星期二                      3597 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-星期三                      3405 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-星期四                      3406 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
-星期五                      3649 commits        █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
-星期六                      1262 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
-星期日                      1000 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
+星期一                      3733 commits        █████░░░░░░░░░░░░░░░░░░░░   18.57 % 
+星期二                      3608 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
+星期三                      3408 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.95 % 
+星期四                      3430 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
+星期五                      3661 commits        █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
+星期六                      1262 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
+星期日                      1000 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
 ```
 
 
@@ -301,45 +301,45 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-PHP                      15 mins             ███████████████░░░░░░░░░░   61.46 % 
-Markdown                 4 mins              █████░░░░░░░░░░░░░░░░░░░░   18.77 % 
-TypeScript               2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
-Vue                      0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.10 % 
-Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+PHP                      12 mins             ██████████████░░░░░░░░░░░   55.63 % 
+Markdown                 4 mins              █████░░░░░░░░░░░░░░░░░░░░   21.61 % 
+TypeScript               2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
+Vue                      0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
+Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
 
 🔥 编辑器: 
-VS Code                  14 mins             ██████████████░░░░░░░░░░░   56.54 % 
-Claude Code              10 mins             ███████████░░░░░░░░░░░░░░   43.46 % 
+VS Code                  12 mins             ███████████████░░░░░░░░░░   58.84 % 
+Claude Code              8 mins              ██████████░░░░░░░░░░░░░░░   41.16 % 
 
 🐱‍💻 项目: 
-tools-laravel            23 mins             ████████████████████████░   94.76 % 
-Blog                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
+tools-laravel            20 mins             ███████████████████████░░   93.97 % 
+Blog                     1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
 
 💻 操作系统: 
-Mac                      25 mins             █████████████████████████   100.00 % 
+Mac                      21 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 mins (59.37%)
+⏱ AI Coding Time: 12 mins (57.7%)
 
-✍️ 258 lines written by AI, 3 lines written by hand (98.85% AI-written)
+✍️ 252 lines written by AI, 2 lines written by hand (99.21% AI-written)
 
-🔤 326,281 Input Tokens, 31,921 Output Tokens
+🔤 45,752 Input Tokens, 26,317 Output Tokens
 
-💵 $31.43 Estimated AI Cost This Week
+💵 $21.28 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 6 AI Prompts
+🧠 2 AI Sessions, 4 AI Prompts
 
-Vscode                   265 lines           █████████████████████████   100.00 % 
+Vscode                   259 lines           █████████████████████████   100.00 % 
 Claude-Code              0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.85% of written lines came from AI
-📚 Verbose Prompter — average 2,748 characters per prompt
+🤖 AI-Driven — 99.21% of written lines came from AI
+📚 Verbose Prompter — average 2,166 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 2.21% of changed lines were hand-edited
+🚀 High AI Trust — 1.52% of changed lines were hand-edited
 ```
 
 **我最常使用 PHP** 
@@ -355,7 +355,7 @@ Astro                    3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 02:55:44 UTC
+ Last Updated on 23/12/2026 01:46:22 UTC
 <!--END_SECTION:waka-->
 
 ---
