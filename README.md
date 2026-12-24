@@ -277,18 +277,18 @@
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     4448 commits        ██████░░░░░░░░░░░░░░░░░░░   22.13 % 
+🌞 早晨                     4449 commits        ██████░░░░░░░░░░░░░░░░░░░   22.13 % 
 🌆 白天                     11286 commits       ██████████████░░░░░░░░░░░   56.14 % 
 🌃 傍晚                     4191 commits        █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
-🌙 晚上                     177 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
+🌙 晚上                     178 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
 ```
 📅 **星期一 时的我最有干劲** 
 
 ```text
 星期一                      3733 commits        █████░░░░░░░░░░░░░░░░░░░░   18.57 % 
 星期二                      3608 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-星期三                      3408 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.95 % 
-星期四                      3430 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
+星期三                      3409 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
+星期四                      3431 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
 星期五                      3661 commits        █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
 星期六                      1262 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
 星期日                      1000 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
@@ -301,30 +301,30 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-PHP                      12 mins             ██████████████░░░░░░░░░░░   55.63 % 
-Markdown                 4 mins              █████░░░░░░░░░░░░░░░░░░░░   21.61 % 
-TypeScript               2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
-Vue                      0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
-Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
+TypeScript               8 mins              █████████░░░░░░░░░░░░░░░░   35.89 % 
+PHP                      7 mins              █████████░░░░░░░░░░░░░░░░   34.38 % 
+Markdown                 4 mins              █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
+Vue                      0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
+Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
 
 🔥 编辑器: 
-VS Code                  12 mins             ███████████████░░░░░░░░░░   58.84 % 
-Claude Code              8 mins              ██████████░░░░░░░░░░░░░░░   41.16 % 
+VS Code                  13 mins             ███████████████░░░░░░░░░░   60.79 % 
+Claude Code              8 mins              ██████████░░░░░░░░░░░░░░░   39.21 % 
 
 🐱‍💻 项目: 
-tools-laravel            20 mins             ███████████████████████░░   93.97 % 
-Blog                     1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+tools-laravel            21 mins             ████████████████████████░   94.11 % 
+Blog                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
 
 💻 操作系统: 
-Mac                      21 mins             █████████████████████████   100.00 % 
+Mac                      22 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 mins (57.7%)
+⏱ AI Coding Time: 12 mins (54.97%)
 
-✍️ 252 lines written by AI, 2 lines written by hand (99.21% AI-written)
+✍️ 252 lines written by AI, 3 lines written by hand (98.82% AI-written)
 
 🔤 45,752 Input Tokens, 26,317 Output Tokens
 
@@ -336,10 +336,10 @@ Vscode                   259 lines           ███████████�
 Claude-Code              0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.21% of written lines came from AI
+🤖 AI-Driven — 98.82% of written lines came from AI
 📚 Verbose Prompter — average 2,166 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 1.52% of changed lines were hand-edited
+🚀 High AI Trust — 2.63% of changed lines were hand-edited
 ```
 
 **我最常使用 PHP** 
@@ -355,7 +355,7 @@ Astro                    3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 01:46:22 UTC
+ Last Updated on 24/12/2026 01:53:30 UTC
 <!--END_SECTION:waka-->
 
 ---
