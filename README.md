@@ -280,7 +280,7 @@
 🌞 早晨                     4449 commits        ██████░░░░░░░░░░░░░░░░░░░   22.13 % 
 🌆 白天                     11286 commits       ██████████████░░░░░░░░░░░   56.14 % 
 🌃 傍晚                     4191 commits        █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
-🌙 晚上                     178 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+🌙 晚上                     179 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
 ```
 📅 **星期一 时的我最有干劲** 
 
@@ -289,7 +289,7 @@
 星期二                      3608 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
 星期三                      3409 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
 星期四                      3431 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
-星期五                      3661 commits        █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
+星期五                      3662 commits        █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
 星期六                      1262 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
 星期日                      1000 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
 ```
@@ -301,45 +301,46 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-TypeScript               8 mins              █████████░░░░░░░░░░░░░░░░   35.89 % 
-PHP                      7 mins              █████████░░░░░░░░░░░░░░░░   34.38 % 
-Markdown                 4 mins              █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
-Vue                      0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
-Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
+Go                       21 mins             ███████░░░░░░░░░░░░░░░░░░   28.37 % 
+Vue                      17 mins             ██████░░░░░░░░░░░░░░░░░░░   22.46 % 
+Markdown                 10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.16 % 
+TypeScript               8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
+PHP                      7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
 
 🔥 编辑器: 
-VS Code                  13 mins             ███████████████░░░░░░░░░░   60.79 % 
-Claude Code              8 mins              ██████████░░░░░░░░░░░░░░░   39.21 % 
+VS Code                  44 mins             ██████████████░░░░░░░░░░░   57.76 % 
+Claude Code              32 mins             ███████████░░░░░░░░░░░░░░   42.24 % 
 
 🐱‍💻 项目: 
-tools-laravel            21 mins             ████████████████████████░   94.11 % 
-Blog                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
+stories                  53 mins             ██████████████████░░░░░░░   70.03 % 
+tools-laravel            21 mins             ███████░░░░░░░░░░░░░░░░░░   28.21 % 
+Blog                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
 
 💻 操作系统: 
-Mac                      22 mins             █████████████████████████   100.00 % 
+Mac                      1 hr 16 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 mins (54.97%)
+⏱ AI Coding Time: 45 mins (59.3%)
 
-✍️ 252 lines written by AI, 3 lines written by hand (98.82% AI-written)
+✍️ 740 lines written by AI, 6 lines written by hand (99.2% AI-written)
 
-🔤 45,752 Input Tokens, 26,317 Output Tokens
+🔤 126,345 Input Tokens, 102,917 Output Tokens
 
-💵 $21.28 Estimated AI Cost This Week
+💵 $38.52 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 4 AI Prompts
+🧠 3 AI Sessions, 11 AI Prompts
 
-Vscode                   259 lines           █████████████████████████   100.00 % 
-Claude-Code              0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Vscode                   634 lines           ███████████████████████░░   93.37 % 
+Claude-Code              45 lines            ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.82% of written lines came from AI
-📚 Verbose Prompter — average 2,166 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 2.63% of changed lines were hand-edited
+🤖 AI-Driven — 99.2% of written lines came from AI
+📄 Detailed Prompter — average 1,234 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 1.43% of changed lines were hand-edited
 ```
 
 **我最常使用 PHP** 
@@ -355,7 +356,7 @@ Astro                    3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 01:53:30 UTC
+ Last Updated on 25/12/2026 01:47:27 UTC
 <!--END_SECTION:waka-->
 
 ---
